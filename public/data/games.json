@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-05T07:43:52.114Z",
-  "expiresAt": "2026-12-06T13:43:52.114Z",
+  "checkedAt": "2026-12-05T20:28:18.663Z",
+  "expiresAt": "2026-12-07T02:28:18.663Z",
   "source": "Xbox México / Microsoft Display Catalog",
-  "examinedProducts": 555,
+  "examinedProducts": 541,
   "unavailableProducts": [],
   "games": [
     {
@@ -28,7 +28,7 @@
       "giftAvailabilityId": "9ZL3SSTWT9F0",
       "offerStartsAt": "2026-11-26T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-10T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -53,7 +53,7 @@
       "giftAvailabilityId": "B228XXP0KMMX",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -78,7 +78,7 @@
       "giftAvailabilityId": "B23JGV9BGPHC",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -102,7 +102,7 @@
       "giftAvailabilityId": "9XM82T2JTZ09",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -127,7 +127,7 @@
       "giftAvailabilityId": "B3PMS60X9W93",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -152,7 +152,7 @@
       "giftAvailabilityId": "B51RJC1P6GV4",
       "offerStartsAt": "2026-12-04T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -177,7 +177,7 @@
       "giftAvailabilityId": "9QVN60CRRH2Z",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -202,7 +202,7 @@
       "giftAvailabilityId": "B2Q3T5VTDP5S",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -227,7 +227,7 @@
       "giftAvailabilityId": "9Q9GB3VSZ1TQ",
       "offerStartsAt": "2026-11-29T15:00:00.0000000Z",
       "offerEndsAt": "2026-12-21T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -252,7 +252,7 @@
       "giftAvailabilityId": "9ZSN916C6HGT",
       "offerStartsAt": "2026-11-29T15:00:00.0000000Z",
       "offerEndsAt": "2026-12-21T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -277,7 +277,7 @@
       "giftAvailabilityId": "9TM4RP582PQT",
       "offerStartsAt": "2026-11-29T15:00:00.0000000Z",
       "offerEndsAt": "2026-12-21T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -302,7 +302,7 @@
       "giftAvailabilityId": "B35LN9DGKZFL",
       "offerStartsAt": "2026-11-29T15:00:00.0000000Z",
       "offerEndsAt": "2026-12-21T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -327,7 +327,7 @@
       "giftAvailabilityId": "9N22T4DPM6B3",
       "offerStartsAt": "2026-11-29T15:00:00.0000000Z",
       "offerEndsAt": "2026-12-21T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -352,7 +352,7 @@
       "giftAvailabilityId": "9X365MZPV5JJ",
       "offerStartsAt": "2026-11-29T15:00:00.0000000Z",
       "offerEndsAt": "2026-12-21T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -377,7 +377,7 @@
       "giftAvailabilityId": "9Z5331N9PT2K",
       "offerStartsAt": "2026-11-29T15:00:00.0000000Z",
       "offerEndsAt": "2026-12-21T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -402,7 +402,7 @@
       "giftAvailabilityId": "9VSWKXL561RZ",
       "offerStartsAt": "2026-11-29T15:00:00.0000000Z",
       "offerEndsAt": "2026-12-21T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -427,7 +427,7 @@
       "giftAvailabilityId": "9P66TFG56ZLL",
       "offerStartsAt": "2026-11-29T15:00:00.0000000Z",
       "offerEndsAt": "2026-12-21T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -452,32 +452,7 @@
       "giftAvailabilityId": "9SKMQHBF15D5",
       "offerStartsAt": "2026-11-29T15:00:00.0000000Z",
       "offerEndsAt": "2026-12-21T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9N6040GVQ88X:0010",
-      "productId": "9N6040GVQ88X",
-      "skuId": "0010",
-      "title": "Adventure of Samsara",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9N6040GVQ88X/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.46988.14028215675764283.2aa32dff-29aa-4b66-af0c-fd33e3894e08.d25b58b9-cb21-4e3d-adae-9c8a43db40ca?w=640&h=360&q=85",
-      "originalSalePrice": 157.05,
-      "originalFullPrice": 349,
-      "discount": "-55%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "9S2GXC21TWMM",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -502,7 +477,7 @@
       "giftAvailabilityId": "9S4N2WVS3B64",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -527,7 +502,7 @@
       "giftAvailabilityId": "9QF93WSW3CDZ",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -552,7 +527,7 @@
       "giftAvailabilityId": "B1M6PN0R8G0N",
       "offerStartsAt": "2026-11-26T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-10T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -576,7 +551,7 @@
       "giftAvailabilityId": "9V2BDJNKVLGC",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -601,7 +576,7 @@
       "giftAvailabilityId": "9QB42S7LF5LF",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -626,207 +601,7 @@
       "giftAvailabilityId": "9RC9SMZGDJ1W",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "C3ND23HM1J1P:0001",
-      "productId": "C3ND23HM1J1P",
-      "skuId": "0001",
-      "title": "Atari Flashback Classics Vol. 1",
-      "url": "https://www.xbox.com/es-MX/games/store/-/C3ND23HM1J1P/0001",
-      "image": "https://store-images.s-microsoft.com/image/apps.45848.66744600691072924.13440e19-53a8-402b-9ae0-5b95374fca5f.50337be7-9005-4c5a-acde-0657664cc3dc?w=640&h=360&q=85",
-      "originalSalePrice": 72.2,
-      "originalFullPrice": 288.83,
-      "discount": "-75%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "B24L7582D5W6",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "C3GVMVXVV7PS:0001",
-      "productId": "C3GVMVXVV7PS",
-      "skuId": "0001",
-      "title": "Atari Flashback Classics Vol. 2",
-      "url": "https://www.xbox.com/es-MX/games/store/-/C3GVMVXVV7PS/0001",
-      "image": "https://store-images.s-microsoft.com/image/apps.45761.66008666199323421.c9db3145-c5b9-4878-9341-2f38506e9f4b.8a0ac43c-805a-4e9d-8e4d-db9ced3e1a90?w=640&h=360&q=85",
-      "originalSalePrice": 72.2,
-      "originalFullPrice": 288.83,
-      "discount": "-75%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "9WVPKMV3L8L2",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "BQZXBCZXHHMP:0001",
-      "productId": "BQZXBCZXHHMP",
-      "skuId": "0001",
-      "title": "Atari Flashback Classics Vol. 3",
-      "url": "https://www.xbox.com/es-MX/games/store/-/BQZXBCZXHHMP/0001",
-      "image": "https://store-images.s-microsoft.com/image/apps.4946.68825642283323796.3a6ee703-1002-4146-be3c-91633c1ac9c8.76b3cff0-49f4-416d-9166-7c37f1147fca?w=640&h=360&q=85",
-      "originalSalePrice": 72.2,
-      "originalFullPrice": 288.83,
-      "discount": "-75%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "B1FMBCT23SB5",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9MZ0XF0NB5Z7:0010",
-      "productId": "9MZ0XF0NB5Z7",
-      "skuId": "0010",
-      "title": "Atari Recharged Bundle: Asteroids + Breakout",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9MZ0XF0NB5Z7/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.10569.13884226996828502.33ba82cf-98e8-44d6-b4df-9fe490705fa6.89a27948-758e-4877-8672-21abb2174570?w=640&h=360&q=85",
-      "originalSalePrice": 79.75,
-      "originalFullPrice": 319,
-      "discount": "-75%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "9TWX6MMSQ62C",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9P5DLBQP2525:0010",
-      "productId": "9P5DLBQP2525",
-      "skuId": "0010",
-      "title": "Atari Recharged Bundle: Berzerk + Quantum",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9P5DLBQP2525/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.30037.14570792307451826.a0951737-ec6a-4df5-8e47-e8460e718508.6239b9f0-8b50-48ea-8e53-c0e92d2bfe94?w=640&h=360&q=85",
-      "originalSalePrice": 79.75,
-      "originalFullPrice": 319,
-      "discount": "-75%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "B27SJ6ZFTD7X",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9PGL25P5ZCSJ:0010",
-      "productId": "9PGL25P5ZCSJ",
-      "skuId": "0010",
-      "title": "Atari Recharged Bundle: Centipede + Black Widow",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9PGL25P5ZCSJ/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.22368.14183629113583475.079d55ce-9eb4-4383-9c42-cb9b555febf6.0b4ea7d8-f4d4-4192-aea9-23b4025b2b2e?w=640&h=360&q=85",
-      "originalSalePrice": 79.75,
-      "originalFullPrice": 319,
-      "discount": "-75%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "9VNK77J3XSH3",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9MZ41R7BZR3L:0010",
-      "productId": "9MZ41R7BZR3L",
-      "skuId": "0010",
-      "title": "Atari Recharged Bundle: Gravitar + Missile Command",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9MZ41R7BZR3L/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.25006.13877616888033671.55b56d29-18e0-43ac-8655-e3dd19165934.68dfa850-b276-4f27-aa0a-de3ee3de03fd?w=640&h=360&q=85",
-      "originalSalePrice": 79.75,
-      "originalFullPrice": 319,
-      "discount": "-75%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "9QMVMHW8LVQ1",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9NJR0BZ8DZPW:0010",
-      "productId": "9NJR0BZ8DZPW",
-      "skuId": "0010",
-      "title": "Atari Recharged Bundle: Yars + Caverns of Mars",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9NJR0BZ8DZPW/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.44635.13675877084086242.81e1f45b-3ead-4f46-871a-df9bf9aa2232.7370a858-54a7-4807-9ccc-c3228c05ef03?w=640&h=360&q=85",
-      "originalSalePrice": 79.75,
-      "originalFullPrice": 319,
-      "discount": "-75%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "9Q4J0DPBXWF9",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -850,7 +625,7 @@
       "giftAvailabilityId": "B0CHFBJ2FWPC",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -875,7 +650,7 @@
       "giftAvailabilityId": "B11HSJC8511X",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -900,7 +675,7 @@
       "giftAvailabilityId": "9X7R4R2KXDT1",
       "offerStartsAt": "2023-10-31T10:00:00.0000000Z",
       "offerEndsAt": "2099-12-30T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -925,7 +700,7 @@
       "giftAvailabilityId": "B15MX39MVMWN",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -950,7 +725,7 @@
       "giftAvailabilityId": "B3HW354BGBHD",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -974,32 +749,7 @@
       "giftAvailabilityId": "9NP0P14HMH6M",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-10T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9NCH4DDSVVPV:0010",
-      "productId": "9NCH4DDSVVPV",
-      "skuId": "0010",
-      "title": "Berzerk: Recharged",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9NCH4DDSVVPV/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.57541.13564051124214607.e69f0fad-72e6-40e1-a980-596c78a223c5.f1b0afac-6684-4a41-aeac-d072d08b66fc?w=640&h=360&q=85",
-      "originalSalePrice": 71.7,
-      "originalFullPrice": 239,
-      "discount": "-70%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "B3QH1TS384H2",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1024,32 +774,7 @@
       "giftAvailabilityId": "9XXCPZ1MZL7V",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9NQL6R3TF299:0010",
-      "productId": "9NQL6R3TF299",
-      "skuId": "0010",
-      "title": "Black Widow: Recharged",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9NQL6R3TF299/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.2671.13767731964887616.13c65c4b-8340-41ec-8230-dc510402f32f.103a06de-14b9-4b7c-9369-ecc9d7f6c5d5?w=640&h=360&q=85",
-      "originalSalePrice": 38.2,
-      "originalFullPrice": 191,
-      "discount": "-80%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "9NT7SWDRCHXQ",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1074,7 +799,7 @@
       "giftAvailabilityId": "9MZGLHLWWC55",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1099,7 +824,7 @@
       "giftAvailabilityId": "B2DS2GJPQ628",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1124,7 +849,7 @@
       "giftAvailabilityId": "B2DFR51KMD9X",
       "offerStartsAt": "2026-11-27T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-06T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1149,7 +874,7 @@
       "giftAvailabilityId": "9ZDXD42X6HL8",
       "offerStartsAt": "2026-11-27T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-06T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1174,7 +899,7 @@
       "giftAvailabilityId": "B20VTQZ2KB3N",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1198,7 +923,7 @@
       "giftAvailabilityId": "9NGLFF23GFLJ",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1223,7 +948,7 @@
       "giftAvailabilityId": "9RHSHNNR7X3H",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1248,56 +973,7 @@
       "giftAvailabilityId": "9PNFWK7DSGD2",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9P7178RS82S7:0010",
-      "productId": "9P7178RS82S7",
-      "skuId": "0010",
-      "title": "Breakout: Recharged",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9P7178RS82S7/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.14502.14613822903200472.7cceb431-0ab2-495d-95d2-9da400aa97c9.42b8bb4d-b85f-46f8-a5d2-96f4a7357ab1?w=640&h=360&q=85",
-      "originalSalePrice": 76.4,
-      "originalFullPrice": 191,
-      "discount": "-60%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "B33DG0KTSZRJ",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9NVS570HF8L5:0010",
-      "productId": "9NVS570HF8L5",
-      "skuId": "0010",
-      "title": "Breath of Life",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9NVS570HF8L5/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.41090.14393113715715310.9bff18a2-9f3c-4696-b6d4-22c4cadf1926.95daede5-a6af-461b-a726-9f7a01ccc839?w=640&h=360&q=85",
-      "originalSalePrice": 215.2,
-      "originalFullPrice": 269,
-      "discount": "-20%",
-      "platform": "Xbox Series X|S",
-      "platforms": [
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "B3V5FP6PKV44",
-      "offerStartsAt": "2026-12-04T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1322,7 +998,7 @@
       "giftAvailabilityId": "9TZC4ZLGNK1F",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1346,7 +1022,7 @@
       "giftAvailabilityId": "B2G2WXTBFCS5",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1370,7 +1046,7 @@
       "giftAvailabilityId": "9PT2MG0LNHW9",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1395,7 +1071,7 @@
       "giftAvailabilityId": "9Z3QSJXCHWP9",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1420,7 +1096,7 @@
       "giftAvailabilityId": "9W0JVR8RZL01",
       "offerStartsAt": "2026-11-27T21:00:00.0000000Z",
       "offerEndsAt": "2026-12-12T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1445,7 +1121,7 @@
       "giftAvailabilityId": "B1671CX10W7J",
       "offerStartsAt": "2026-12-04T15:00:00.0000000Z",
       "offerEndsAt": "2026-12-18T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1470,7 +1146,7 @@
       "giftAvailabilityId": "9PJHDQSDVC9B",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1495,7 +1171,7 @@
       "giftAvailabilityId": "9QZD9R4CXK31",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1520,7 +1196,7 @@
       "giftAvailabilityId": "B39W2TQ3M3J6",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1544,7 +1220,7 @@
       "giftAvailabilityId": "9T0LGL5286QP",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1569,7 +1245,7 @@
       "giftAvailabilityId": "9VLM7G6K6MPQ",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1593,7 +1269,7 @@
       "giftAvailabilityId": "9RGS3HP9KR7L",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1618,7 +1294,7 @@
       "giftAvailabilityId": "9T7WVJZ5W52K",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1643,7 +1319,7 @@
       "giftAvailabilityId": "9XW17RJC7F2Z",
       "offerStartsAt": "2026-11-27T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-06T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1668,7 +1344,7 @@
       "giftAvailabilityId": "9WS0MQ90PB7C",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1693,7 +1369,7 @@
       "giftAvailabilityId": "9PHKBZT953BN",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1718,7 +1394,7 @@
       "giftAvailabilityId": "9R5DSXMD310S",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1743,7 +1419,7 @@
       "giftAvailabilityId": "B09VN1V83S4V",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1768,7 +1444,7 @@
       "giftAvailabilityId": "9VDG256RNVWQ",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1793,7 +1469,7 @@
       "giftAvailabilityId": "9PLHNF0CHVJ2",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1817,7 +1493,7 @@
       "giftAvailabilityId": "9X0HRFWML4CW",
       "offerStartsAt": "2026-12-04T18:00:00.0000000Z",
       "offerEndsAt": "2026-12-18T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1841,7 +1517,7 @@
       "giftAvailabilityId": "B4VM4JNHB2TL",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1866,7 +1542,7 @@
       "giftAvailabilityId": "9WKL7V3GX0NP",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1890,7 +1566,7 @@
       "giftAvailabilityId": "9SZTHL97LQXH",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1915,7 +1591,7 @@
       "giftAvailabilityId": "9P5Z2T63S8R1",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1939,7 +1615,7 @@
       "giftAvailabilityId": "B0P2LT8NBJF5",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1964,7 +1640,7 @@
       "giftAvailabilityId": "9NZFJRDFHPN0",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T19:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -1988,7 +1664,7 @@
       "giftAvailabilityId": "9N0JSHXJFDNB",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2013,7 +1689,7 @@
       "giftAvailabilityId": "B02GWGRWM8M9",
       "offerStartsAt": "2026-11-24T17:00:00.0000000Z",
       "offerEndsAt": "2026-12-09T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2038,7 +1714,7 @@
       "giftAvailabilityId": "B0MCTRKRRQJR",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2063,7 +1739,7 @@
       "giftAvailabilityId": "9PHGT5DXG0TP",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2088,7 +1764,7 @@
       "giftAvailabilityId": "9P88RTJMKM1Q",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2113,7 +1789,7 @@
       "giftAvailabilityId": "9X4NPSRHP6LL",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2138,7 +1814,7 @@
       "giftAvailabilityId": "B0NW3XXSSCD2",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2163,7 +1839,7 @@
       "giftAvailabilityId": "9TTB1FN0QQHG",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2188,7 +1864,7 @@
       "giftAvailabilityId": "9XH2KDQ3STZ8",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2213,7 +1889,7 @@
       "giftAvailabilityId": "B06VT69RL14Z",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2238,7 +1914,7 @@
       "giftAvailabilityId": "B4JMDXS6Z6F0",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2263,7 +1939,7 @@
       "giftAvailabilityId": "B1JB1XG858VJ",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2288,7 +1964,7 @@
       "giftAvailabilityId": "9ZWVHPDQG0F5",
       "offerStartsAt": "2026-12-05T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2313,7 +1989,7 @@
       "giftAvailabilityId": "9XJ53SV001QD",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2338,7 +2014,7 @@
       "giftAvailabilityId": "9ZT0RRQN84WG",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2363,7 +2039,7 @@
       "giftAvailabilityId": "9NSN3M94N5D2",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2388,7 +2064,7 @@
       "giftAvailabilityId": "B4JJQNXNL4XN",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2409,10 +2085,10 @@
       "market": "MX",
       "currency": "MXN",
       "giftable": true,
-      "giftAvailabilityId": "9N43FP726HNV",
+      "giftAvailabilityId": "9SDG6PF1HCHZ",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2437,7 +2113,7 @@
       "giftAvailabilityId": "9R0ZCZS3RS73",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T19:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2462,7 +2138,7 @@
       "giftAvailabilityId": "9ND409B0P7B8",
       "offerStartsAt": "2026-12-05T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2486,7 +2162,7 @@
       "giftAvailabilityId": "9R6KKPPQCK5J",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2510,7 +2186,7 @@
       "giftAvailabilityId": "B10VTM5W8XBW",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2535,7 +2211,7 @@
       "giftAvailabilityId": "9NXMH45ZWS77",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2560,7 +2236,7 @@
       "giftAvailabilityId": "9WDCG7Q387TC",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2585,7 +2261,7 @@
       "giftAvailabilityId": "B38G8RQ569NF",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2610,7 +2286,7 @@
       "giftAvailabilityId": "B15CDHW8LF43",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2635,7 +2311,7 @@
       "giftAvailabilityId": "B1K7CP8TCD3H",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2659,7 +2335,7 @@
       "giftAvailabilityId": "9Q643CJSTXHD",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2684,7 +2360,7 @@
       "giftAvailabilityId": "B12GGR2QRMGS",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2708,7 +2384,7 @@
       "giftAvailabilityId": "B14WJMD9NKHZ",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2733,7 +2409,7 @@
       "giftAvailabilityId": "B0KPW0DSR7MZ",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2758,7 +2434,7 @@
       "giftAvailabilityId": "9XKZL17W6G3R",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2783,7 +2459,7 @@
       "giftAvailabilityId": "9T560FWGD05X",
       "offerStartsAt": "2026-12-02T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T19:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2808,7 +2484,7 @@
       "giftAvailabilityId": "9WQHHFW90MW6",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2832,7 +2508,7 @@
       "giftAvailabilityId": "9XJ4B3Q5K08R",
       "offerStartsAt": "2026-11-30T08:00:00.0000000Z",
       "offerEndsAt": "2026-12-22T07:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2857,7 +2533,7 @@
       "giftAvailabilityId": "9R1SJXP50X38",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2881,7 +2557,7 @@
       "giftAvailabilityId": "9TDQFZ425Q94",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2906,7 +2582,7 @@
       "giftAvailabilityId": "9VT0TRLM6CBD",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2931,7 +2607,7 @@
       "giftAvailabilityId": "9TL12PHCTC73",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-11T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2955,7 +2631,7 @@
       "giftAvailabilityId": "9RGCVRKF3CW4",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-09T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -2980,7 +2656,7 @@
       "giftAvailabilityId": "9QR06LSG6VBX",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3005,7 +2681,7 @@
       "giftAvailabilityId": "9N6LF9HF6684",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3030,7 +2706,7 @@
       "giftAvailabilityId": "B0V4NKWK243T",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3054,7 +2730,7 @@
       "giftAvailabilityId": "B286W1WF9339",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3079,7 +2755,7 @@
       "giftAvailabilityId": "B0VXZ6D8145F",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3103,7 +2779,7 @@
       "giftAvailabilityId": "9TFB8VNF963F",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3128,7 +2804,7 @@
       "giftAvailabilityId": "B1VNFVMHSW9P",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3153,7 +2829,7 @@
       "giftAvailabilityId": "9Z096KKRR6X0",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3178,7 +2854,7 @@
       "giftAvailabilityId": "B29K3X21VGS9",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3203,7 +2879,7 @@
       "giftAvailabilityId": "B2NKB671Z33X",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3228,7 +2904,7 @@
       "giftAvailabilityId": "9SJPS5GR7C04",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3253,7 +2929,7 @@
       "giftAvailabilityId": "9Q4ZCK115BM1",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3278,7 +2954,7 @@
       "giftAvailabilityId": "9W6FSVMLZD17",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3303,7 +2979,7 @@
       "giftAvailabilityId": "9N2TTQDLH7Q1",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3328,7 +3004,7 @@
       "giftAvailabilityId": "B2ZKCPDL917C",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3353,7 +3029,7 @@
       "giftAvailabilityId": "9TVXFJ1CZ2D5",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3378,7 +3054,7 @@
       "giftAvailabilityId": "9Q463NWCNGZ0",
       "offerStartsAt": "2026-12-05T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3402,7 +3078,7 @@
       "giftAvailabilityId": "9VL414XRN709",
       "offerStartsAt": "2026-11-27T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-10T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3427,7 +3103,7 @@
       "giftAvailabilityId": "B4DWDSNXXGG5",
       "offerStartsAt": "2026-12-04T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-18T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3452,7 +3128,7 @@
       "giftAvailabilityId": "9TM3CW608X5S",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3477,7 +3153,7 @@
       "giftAvailabilityId": "B17W3QHVRPG3",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3501,7 +3177,7 @@
       "giftAvailabilityId": "9V0XHKZ4BF91",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3525,7 +3201,7 @@
       "giftAvailabilityId": "9Q9WJ7QHDMKB",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3549,7 +3225,7 @@
       "giftAvailabilityId": "B47CT5KXR915",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3574,7 +3250,7 @@
       "giftAvailabilityId": "B05NN814GN1F",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3599,7 +3275,7 @@
       "giftAvailabilityId": "B4F7DPFK8VM5",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3624,7 +3300,7 @@
       "giftAvailabilityId": "9WHW15XZ1395",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3649,7 +3325,7 @@
       "giftAvailabilityId": "B0TL7D35K4NL",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3674,7 +3350,7 @@
       "giftAvailabilityId": "B41T400NTW24",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3698,7 +3374,7 @@
       "giftAvailabilityId": "B4VT6LTNBD74",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3723,7 +3399,7 @@
       "giftAvailabilityId": "B3Q87VZS88VM",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3747,7 +3423,7 @@
       "giftAvailabilityId": "9W75S5TNF2TV",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3771,7 +3447,7 @@
       "giftAvailabilityId": "9R7W3BL01G2Z",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3796,7 +3472,7 @@
       "giftAvailabilityId": "9Z5HTF090P3J",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3821,32 +3497,7 @@
       "giftAvailabilityId": "B3PDQ1QSMW94",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9PHF27SH4QC4:0010",
-      "productId": "9PHF27SH4QC4",
-      "skuId": "0010",
-      "title": "I, Robot",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9PHF27SH4QC4/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.49246.14233160234811217.559f46ce-2d8c-406c-ba88-c62ff50f6950.4f64ffb6-4ff2-4676-a56f-879d33053ef5?w=640&h=360&q=85",
-      "originalSalePrice": 107.6,
-      "originalFullPrice": 269,
-      "discount": "-60%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "B404GB9VL88Q",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3871,7 +3522,7 @@
       "giftAvailabilityId": "9PC018273S0X",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3895,7 +3546,7 @@
       "giftAvailabilityId": "B2HC6CZC4CWJ",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3920,7 +3571,7 @@
       "giftAvailabilityId": "9Z0WQC8WK1V8",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3944,7 +3595,7 @@
       "giftAvailabilityId": "9V7S4CDGXZKC",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3969,7 +3620,7 @@
       "giftAvailabilityId": "9SRBP704XQ8M",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -3994,7 +3645,7 @@
       "giftAvailabilityId": "9MTF8XXX2HST",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4018,7 +3669,7 @@
       "giftAvailabilityId": "9WNHBF6J97PT",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4043,7 +3694,7 @@
       "giftAvailabilityId": "B002MRWXQ5Q6",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-18T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4068,7 +3719,7 @@
       "giftAvailabilityId": "B3B4HPRMZLCR",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-18T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4092,7 +3743,7 @@
       "giftAvailabilityId": "9R4C40TJWT7X",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-18T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4117,7 +3768,7 @@
       "giftAvailabilityId": "9TMJNWK3N2TW",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4142,7 +3793,7 @@
       "giftAvailabilityId": "9S6NS24975QK",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4167,7 +3818,7 @@
       "giftAvailabilityId": "9NGK4ZV1H57F",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4191,7 +3842,7 @@
       "giftAvailabilityId": "9RP5C9BC27D4",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4216,7 +3867,7 @@
       "giftAvailabilityId": "9X1JP8T8PTS1",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4241,7 +3892,7 @@
       "giftAvailabilityId": "B2FB76BVR0CH",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4266,7 +3917,7 @@
       "giftAvailabilityId": "B3W50QCWPT52",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4291,7 +3942,7 @@
       "giftAvailabilityId": "B4QL85JQV826",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4316,7 +3967,7 @@
       "giftAvailabilityId": "B4MPGTTBPLFP",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4341,7 +3992,7 @@
       "giftAvailabilityId": "9ZWRH2B8BJV4",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4365,7 +4016,7 @@
       "giftAvailabilityId": "B4BXQVG4K2PN",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4390,7 +4041,7 @@
       "giftAvailabilityId": "9ZZJRKJQSVG0",
       "offerStartsAt": "2026-12-04T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-19T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4415,7 +4066,7 @@
       "giftAvailabilityId": "B0V7WM172V2J",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4439,7 +4090,7 @@
       "giftAvailabilityId": "9W8PT7XQC1P1",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4464,7 +4115,7 @@
       "giftAvailabilityId": "9TWCP7Z72103",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4489,7 +4140,7 @@
       "giftAvailabilityId": "9VH45WL412VK",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4514,7 +4165,7 @@
       "giftAvailabilityId": "9NPGB8R7VZ96",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-23T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4539,7 +4190,7 @@
       "giftAvailabilityId": "9TLTSMSBKQS3",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4564,7 +4215,7 @@
       "giftAvailabilityId": "B2LKQGG5L0PT",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4588,7 +4239,7 @@
       "giftAvailabilityId": "9N5K886SDPCH",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4613,7 +4264,7 @@
       "giftAvailabilityId": "9WB6LX6BPCZ1",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4638,7 +4289,7 @@
       "giftAvailabilityId": "B15BPQSS8BLJ",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4662,7 +4313,7 @@
       "giftAvailabilityId": "9R9BJ2P0ZDHG",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4687,7 +4338,7 @@
       "giftAvailabilityId": "B2264CD8GKQV",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4711,7 +4362,7 @@
       "giftAvailabilityId": "9P91GWJ1BFZ8",
       "offerStartsAt": "2026-12-02T13:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4736,7 +4387,7 @@
       "giftAvailabilityId": "9ZTCW0W7LCMG",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4760,7 +4411,7 @@
       "giftAvailabilityId": "9S0VBPWMLRBZ",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T19:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4784,7 +4435,7 @@
       "giftAvailabilityId": "9PM5G5SHK16T",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T19:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4809,7 +4460,7 @@
       "giftAvailabilityId": "9P96LPG201DX",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4834,7 +4485,7 @@
       "giftAvailabilityId": "B37XX3X555GG",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4859,7 +4510,7 @@
       "giftAvailabilityId": "9WMXX77VS46G",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4884,7 +4535,7 @@
       "giftAvailabilityId": "9VDB5H291DFQ",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4909,7 +4560,7 @@
       "giftAvailabilityId": "9Z0XTC646SWV",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4934,7 +4585,7 @@
       "giftAvailabilityId": "9QTC31QRRNMN",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4959,7 +4610,7 @@
       "giftAvailabilityId": "B4TDF6F3V382",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -4983,7 +4634,7 @@
       "giftAvailabilityId": "9PKV4ZXM2FZW",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5007,7 +4658,7 @@
       "giftAvailabilityId": "9NQ66M46MFF5",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5032,7 +4683,7 @@
       "giftAvailabilityId": "9TTL5CGTXN8D",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5057,7 +4708,7 @@
       "giftAvailabilityId": "9R91GQVPQBQR",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5082,7 +4733,7 @@
       "giftAvailabilityId": "9PNR62R831FN",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5106,7 +4757,7 @@
       "giftAvailabilityId": "B1H4BJJW45BF",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5131,7 +4782,7 @@
       "giftAvailabilityId": "9WW6J6XH17K5",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5155,7 +4806,7 @@
       "giftAvailabilityId": "B2GMHPL3Q280",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2027-01-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5180,7 +4831,7 @@
       "giftAvailabilityId": "9XMRRGF3PMVB",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5205,7 +4856,7 @@
       "giftAvailabilityId": "9PK1SLJZJM06",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5230,7 +4881,7 @@
       "giftAvailabilityId": "9W2NKH96WPLP",
       "offerStartsAt": "2026-11-26T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-10T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5255,7 +4906,7 @@
       "giftAvailabilityId": "9XVN1KR5L79F",
       "offerStartsAt": "2026-12-02T06:00:00.0000000Z",
       "offerEndsAt": "2026-12-25T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5279,7 +4930,7 @@
       "giftAvailabilityId": "9VPQXG0JFNGX",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5304,7 +4955,7 @@
       "giftAvailabilityId": "9NQ9F6JJQ7T1",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5329,7 +4980,7 @@
       "giftAvailabilityId": "B0CSQ72VD36Z",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5354,7 +5005,7 @@
       "giftAvailabilityId": "9SD8N5PNW5CN",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5379,7 +5030,7 @@
       "giftAvailabilityId": "9Q2KXHXW2MRP",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5404,7 +5055,7 @@
       "giftAvailabilityId": "9RJ6CW7BZB1C",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5429,7 +5080,7 @@
       "giftAvailabilityId": "9XFWRV66RP7F",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5454,7 +5105,7 @@
       "giftAvailabilityId": "9SSNFMCH21PD",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5478,7 +5129,7 @@
       "giftAvailabilityId": "9XNGRZ07SLR6",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5503,7 +5154,7 @@
       "giftAvailabilityId": "B00ZKM57CCS1",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5528,7 +5179,7 @@
       "giftAvailabilityId": "9T5P64VQFPFS",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5552,7 +5203,7 @@
       "giftAvailabilityId": "9R7M2GZ4LQ8J",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5577,7 +5228,7 @@
       "giftAvailabilityId": "B1F70XRB32BF",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5602,7 +5253,7 @@
       "giftAvailabilityId": "9VC4CR0Z3TC1",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5627,7 +5278,7 @@
       "giftAvailabilityId": "9SCB0G19XZRM",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5652,7 +5303,7 @@
       "giftAvailabilityId": "9NBQSXDTL3FZ",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5677,7 +5328,7 @@
       "giftAvailabilityId": "9T263WFK1H2N",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5702,7 +5353,7 @@
       "giftAvailabilityId": "B2NVDMKF1QS7",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5727,7 +5378,7 @@
       "giftAvailabilityId": "9THZ7P87ZW2T",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5752,7 +5403,7 @@
       "giftAvailabilityId": "B32SDKHVG3TR",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5777,7 +5428,7 @@
       "giftAvailabilityId": "9PK5KJ86L9SL",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5802,7 +5453,7 @@
       "giftAvailabilityId": "9V74KWK1F47K",
       "offerStartsAt": "2026-11-27T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-12T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5827,7 +5478,7 @@
       "giftAvailabilityId": "9X493T1BLG0Q",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5852,7 +5503,7 @@
       "giftAvailabilityId": "B4983W1Q70WS",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5877,7 +5528,7 @@
       "giftAvailabilityId": "B35FGRGCS4G1",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5902,7 +5553,7 @@
       "giftAvailabilityId": "9ZTGNRTJC371",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5927,7 +5578,7 @@
       "giftAvailabilityId": "B0GZLLNVCP5W",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5952,7 +5603,7 @@
       "giftAvailabilityId": "9NVVLDP3QFRG",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -5977,7 +5628,7 @@
       "giftAvailabilityId": "9SBTD9CGSKR2",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6002,7 +5653,7 @@
       "giftAvailabilityId": "9PQT8HB1GM1M",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6027,7 +5678,7 @@
       "giftAvailabilityId": "9XCBZ11M3K6W",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6052,7 +5703,7 @@
       "giftAvailabilityId": "B02LGXQ1P5FF",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6077,7 +5728,7 @@
       "giftAvailabilityId": "B2GMDQ6P1QP0",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6102,7 +5753,7 @@
       "giftAvailabilityId": "B0Z4HFFZVNF3",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6127,7 +5778,7 @@
       "giftAvailabilityId": "B1P58HPH5JW2",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6152,7 +5803,7 @@
       "giftAvailabilityId": "B4CP0MHZWVJB",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6177,7 +5828,7 @@
       "giftAvailabilityId": "B34818XDTMDB",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6201,7 +5852,7 @@
       "giftAvailabilityId": "9VL3TX1Z9Q0J",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6226,7 +5877,7 @@
       "giftAvailabilityId": "9RGWW842SGRF",
       "offerStartsAt": "2026-12-05T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6251,7 +5902,7 @@
       "giftAvailabilityId": "9ZMJ52P061VC",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6276,7 +5927,7 @@
       "giftAvailabilityId": "B1QQXM7T313C",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6301,7 +5952,7 @@
       "giftAvailabilityId": "B124HCFF9783",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6326,7 +5977,7 @@
       "giftAvailabilityId": "9TGSK9TS0GR4",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6351,7 +6002,7 @@
       "giftAvailabilityId": "B0HQRG1W0LZG",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6375,7 +6026,7 @@
       "giftAvailabilityId": "B41J8HZ43G9D",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6400,7 +6051,7 @@
       "giftAvailabilityId": "9RZCN97K6XG1",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6425,7 +6076,7 @@
       "giftAvailabilityId": "9N5CVHFQMVFC",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-09T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6450,7 +6101,7 @@
       "giftAvailabilityId": "9X30KRCXGNH3",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6475,7 +6126,7 @@
       "giftAvailabilityId": "9VDJZS6B9FTM",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6500,7 +6151,7 @@
       "giftAvailabilityId": "9Q5H6K3Z04B1",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6524,7 +6175,7 @@
       "giftAvailabilityId": "9W3ZV5S4D1XP",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6549,7 +6200,7 @@
       "giftAvailabilityId": "9ZFG5T3QKSH9",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6574,7 +6225,7 @@
       "giftAvailabilityId": "B06PTQKDF7MX",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6598,7 +6249,7 @@
       "giftAvailabilityId": "9PZ3W08CLXQ2",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6623,7 +6274,7 @@
       "giftAvailabilityId": "9SK8V8Z117SB",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T19:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6648,7 +6299,7 @@
       "giftAvailabilityId": "9SMX7DW077XF",
       "offerStartsAt": "2026-11-24T12:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6673,7 +6324,7 @@
       "giftAvailabilityId": "B33M4XHBHR45",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-18T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6698,7 +6349,7 @@
       "giftAvailabilityId": "B0137JR72XL9",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6723,7 +6374,7 @@
       "giftAvailabilityId": "9RS7B2JL4R1K",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6748,7 +6399,7 @@
       "giftAvailabilityId": "9R2NC238VL9P",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6773,7 +6424,7 @@
       "giftAvailabilityId": "9XVTX8G6T7FC",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6798,7 +6449,7 @@
       "giftAvailabilityId": "9MTM70VCW64L",
       "offerStartsAt": "2026-12-02T15:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6823,7 +6474,7 @@
       "giftAvailabilityId": "B0JQSCBJQKTJ",
       "offerStartsAt": "2026-11-24T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6848,7 +6499,7 @@
       "giftAvailabilityId": "9RS4K7ZGG5ZM",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6873,7 +6524,7 @@
       "giftAvailabilityId": "9V94F036DNFH",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6898,7 +6549,7 @@
       "giftAvailabilityId": "9N3Z38QF4113",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6922,7 +6573,32 @@
       "giftAvailabilityId": "9ZFDN733FN59",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
+      "source": "Microsoft Display Catalog"
+    },
+    {
+      "id": "9N0H9ZL61VGM:0010",
+      "productId": "9N0H9ZL61VGM",
+      "skuId": "0010",
+      "title": "Renzo Racer",
+      "url": "https://www.xbox.com/es-MX/games/store/-/9N0H9ZL61VGM/0010",
+      "image": "https://store-images.s-microsoft.com/image/apps.44570.13921179865689872.37fe3392-dbf5-4135-974a-dbc3f3e00039.dcb8e405-f5cd-4e78-8f3e-1b0d81e220df?w=640&h=360&q=85",
+      "originalSalePrice": 274.5,
+      "originalFullPrice": 549,
+      "discount": "-50%",
+      "platform": "Xbox One · Xbox Series X|S",
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "kind": "game",
+      "market": "MX",
+      "currency": "MXN",
+      "giftable": true,
+      "giftAvailabilityId": "B1WCBRTL95BM",
+      "offerStartsAt": "2026-12-05T00:00:00.0000000Z",
+      "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6946,7 +6622,7 @@
       "giftAvailabilityId": "B00BPPMGGFP8",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6970,7 +6646,7 @@
       "giftAvailabilityId": "9T5C46NNPGJX",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -6995,7 +6671,7 @@
       "giftAvailabilityId": "9XQBP4SW5B24",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7020,7 +6696,7 @@
       "giftAvailabilityId": "B2VWTV8BSX3X",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7045,7 +6721,7 @@
       "giftAvailabilityId": "9XVPQL7JCL0F",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7069,7 +6745,7 @@
       "giftAvailabilityId": "9T4R301FJTLN",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7093,7 +6769,7 @@
       "giftAvailabilityId": "B1KTN597QWDH",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7117,7 +6793,7 @@
       "giftAvailabilityId": "9VLF0KM6MKP8",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7141,7 +6817,7 @@
       "giftAvailabilityId": "9NM2LBHLM04P",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7166,7 +6842,7 @@
       "giftAvailabilityId": "B1ZMTG1FDBP5",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7190,7 +6866,7 @@
       "giftAvailabilityId": "9PXL76C5X4K3",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7214,7 +6890,7 @@
       "giftAvailabilityId": "B0V4PWKS9FZQ",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7239,7 +6915,7 @@
       "giftAvailabilityId": "B06XZT3C4Q95",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7264,32 +6940,7 @@
       "giftAvailabilityId": "9VRTS2FNJ78S",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-18T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9N46FXWKHZ24:0010",
-      "productId": "9N46FXWKHZ24",
-      "skuId": "0010",
-      "title": "RollerCoaster Tycoon Adventures Deluxe",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9N46FXWKHZ24/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.23668.13993401178697483.0183924c-2093-48ed-a632-ff33edcf6459.cc30ef69-8a14-4ef2-96a7-b592c17a62d4?w=640&h=360&q=85",
-      "originalSalePrice": 224.75,
-      "originalFullPrice": 899,
-      "discount": "-75%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "9XFMGDL6H46H",
-      "offerStartsAt": "2026-11-19T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7314,7 +6965,7 @@
       "giftAvailabilityId": "9SKHG5DWVCFB",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-18T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7339,7 +6990,7 @@
       "giftAvailabilityId": "9V9NMZ78HS35",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7364,7 +7015,7 @@
       "giftAvailabilityId": "B4XWVTTC8TF4",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7389,7 +7040,7 @@
       "giftAvailabilityId": "9NKP276H02BC",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7414,7 +7065,7 @@
       "giftAvailabilityId": "9VM2VVJ1GNXL",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7439,7 +7090,7 @@
       "giftAvailabilityId": "B2940TRTM3Q6",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7463,7 +7114,7 @@
       "giftAvailabilityId": "9XBXV38VNDX6",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7488,7 +7139,7 @@
       "giftAvailabilityId": "B005N281HGD9",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7513,7 +7164,7 @@
       "giftAvailabilityId": "9X3DCF8FVQWG",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7538,7 +7189,7 @@
       "giftAvailabilityId": "9S03F48F5GKS",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7563,7 +7214,7 @@
       "giftAvailabilityId": "9XLN5LPVSQTQ",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7588,7 +7239,7 @@
       "giftAvailabilityId": "B49PD2R6N85G",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7613,7 +7264,7 @@
       "giftAvailabilityId": "9N9LXP7SBHQJ",
       "offerStartsAt": "2026-11-30T08:00:00.0000000Z",
       "offerEndsAt": "2026-12-22T07:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7638,7 +7289,7 @@
       "giftAvailabilityId": "9XVL3R2Q46C4",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7663,7 +7314,7 @@
       "giftAvailabilityId": "9S8T23NZJ82F",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7688,7 +7339,7 @@
       "giftAvailabilityId": "9WMDGGFK4CSK",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7713,7 +7364,7 @@
       "giftAvailabilityId": "B35DVWXJ3FXL",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7738,7 +7389,7 @@
       "giftAvailabilityId": "B0XN590BSPTX",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7763,7 +7414,7 @@
       "giftAvailabilityId": "9PF99D6C1C6B",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7788,7 +7439,7 @@
       "giftAvailabilityId": "9SR8DMTX2J00",
       "offerStartsAt": "2026-11-24T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7813,7 +7464,7 @@
       "giftAvailabilityId": "9Q81FM0MNWGF",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7837,7 +7488,7 @@
       "giftAvailabilityId": "9QT4CJ1MV7CH",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7862,7 +7513,7 @@
       "giftAvailabilityId": "9QGL6MJLBLLB",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7887,7 +7538,7 @@
       "giftAvailabilityId": "9TW0L6L1WCTL",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7912,7 +7563,7 @@
       "giftAvailabilityId": "9T589F6VF74G",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7936,7 +7587,7 @@
       "giftAvailabilityId": "9T40V0T0BTH3",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7961,7 +7612,7 @@
       "giftAvailabilityId": "B4BNZ9CJRBZS",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -7986,7 +7637,7 @@
       "giftAvailabilityId": "B0VHWS8GDRMW",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8011,7 +7662,7 @@
       "giftAvailabilityId": "B282TP23M7SZ",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8036,7 +7687,7 @@
       "giftAvailabilityId": "9TSHW78TXGN0",
       "offerStartsAt": "2026-12-04T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-22T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8060,7 +7711,7 @@
       "giftAvailabilityId": "B3M4CNRDVWC9",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8085,7 +7736,7 @@
       "giftAvailabilityId": "B0RTVC2VSLPV",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8110,7 +7761,7 @@
       "giftAvailabilityId": "9PPRWF58FKKN",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8135,7 +7786,7 @@
       "giftAvailabilityId": "B1R5BJRZ2FX4",
       "offerStartsAt": "2017-12-12T10:00:00.0000000Z",
       "offerEndsAt": "2099-12-30T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8160,7 +7811,7 @@
       "giftAvailabilityId": "B123WPJ576HW",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8185,7 +7836,7 @@
       "giftAvailabilityId": "9X6W24P37VBM",
       "offerStartsAt": "2026-12-05T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8210,7 +7861,7 @@
       "giftAvailabilityId": "B4LQ8M90W4PL",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8234,7 +7885,7 @@
       "giftAvailabilityId": "9PFXQQF9DXW7",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T19:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8258,7 +7909,32 @@
       "giftAvailabilityId": "B0Q9PR6N0BQZ",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T19:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
+      "source": "Microsoft Display Catalog"
+    },
+    {
+      "id": "9N90TMJFH89S:0010",
+      "productId": "9N90TMJFH89S",
+      "skuId": "0010",
+      "title": "Starward Rogue: Complete Edition",
+      "url": "https://www.xbox.com/es-MX/games/store/-/9N90TMJFH89S/0010",
+      "image": "https://store-images.s-microsoft.com/image/apps.65025.13542392145674553.4f3db4de-241c-49f4-9107-0349df235a4e.bd2d8346-de04-449e-a3d7-c41b6fbed97b?w=640&h=360&q=85",
+      "originalSalePrice": 87.25,
+      "originalFullPrice": 349,
+      "discount": "-75%",
+      "platform": "Xbox One · Xbox Series X|S",
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "kind": "game",
+      "market": "MX",
+      "currency": "MXN",
+      "giftable": true,
+      "giftAvailabilityId": "9VW1RS7W58S4",
+      "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
+      "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8282,7 +7958,7 @@
       "giftAvailabilityId": "B303WP9ZSRCG",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8307,7 +7983,7 @@
       "giftAvailabilityId": "9ZTMCPQ08P1C",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8331,7 +8007,7 @@
       "giftAvailabilityId": "B0HPBXM378Q9",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8356,7 +8032,7 @@
       "giftAvailabilityId": "B2W8DJ9HG2LT",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-11T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8380,7 +8056,7 @@
       "giftAvailabilityId": "9X2QP615B497",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-11T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8405,7 +8081,7 @@
       "giftAvailabilityId": "9P012XKFC0JP",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8429,7 +8105,7 @@
       "giftAvailabilityId": "B4R1467DHJ51",
       "offerStartsAt": "2026-12-04T21:00:00.0000000Z",
       "offerEndsAt": "2026-12-19T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8454,7 +8130,7 @@
       "giftAvailabilityId": "9WT1J177Z11R",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8479,7 +8155,7 @@
       "giftAvailabilityId": "B3M9XRPHHD3L",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8503,7 +8179,7 @@
       "giftAvailabilityId": "B1HD5VFH750P",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8528,7 +8204,7 @@
       "giftAvailabilityId": "9X3WVCZPPN2G",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8553,7 +8229,7 @@
       "giftAvailabilityId": "9WB9LHVJV301",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8578,7 +8254,7 @@
       "giftAvailabilityId": "9X4K0NNM44LZ",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8602,7 +8278,7 @@
       "giftAvailabilityId": "9PRNZ5JTNNKJ",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8626,7 +8302,7 @@
       "giftAvailabilityId": "9P632MG750X5",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8651,7 +8327,7 @@
       "giftAvailabilityId": "9TH3BVBT9L70",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8676,7 +8352,7 @@
       "giftAvailabilityId": "9V2Z36Z8QDX4",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8700,7 +8376,7 @@
       "giftAvailabilityId": "B4LC9KVQ64KK",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8725,7 +8401,7 @@
       "giftAvailabilityId": "9WJ9Z5KLKC9X",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8749,7 +8425,7 @@
       "giftAvailabilityId": "9VG6T5XRC5F4",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8773,7 +8449,7 @@
       "giftAvailabilityId": "9ZBVS8PRD3WS",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8797,7 +8473,7 @@
       "giftAvailabilityId": "9QJPJFMBX92W",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8822,7 +8498,7 @@
       "giftAvailabilityId": "9RHGKV82K3VN",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8847,7 +8523,7 @@
       "giftAvailabilityId": "9XB7WD2VBRS5",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8872,7 +8548,7 @@
       "giftAvailabilityId": "9RC4M51JTP5S",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8896,7 +8572,7 @@
       "giftAvailabilityId": "9NSCMZSV0DW5",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8921,7 +8597,7 @@
       "giftAvailabilityId": "9W1N96Q7D8BP",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8946,7 +8622,7 @@
       "giftAvailabilityId": "9P8W3G6WWNFR",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8971,7 +8647,7 @@
       "giftAvailabilityId": "9VDVC8MS4VG0",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -8996,7 +8672,7 @@
       "giftAvailabilityId": "9S0N06LK2ZCB",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9021,7 +8697,7 @@
       "giftAvailabilityId": "B35KS3S57DX0",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9046,7 +8722,7 @@
       "giftAvailabilityId": "9T91HSWZVMCJ",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9071,7 +8747,7 @@
       "giftAvailabilityId": "9SJ891MLVVJB",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9096,7 +8772,7 @@
       "giftAvailabilityId": "9N1KZZG0BQCM",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9120,7 +8796,7 @@
       "giftAvailabilityId": "9MXXCFMBB757",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9144,7 +8820,7 @@
       "giftAvailabilityId": "B200WDFPNXZM",
       "offerStartsAt": "2026-12-02T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9169,7 +8845,7 @@
       "giftAvailabilityId": "B3MWJK7GBWL6",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9194,7 +8870,7 @@
       "giftAvailabilityId": "9V1RSCXQGNW0",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9218,7 +8894,7 @@
       "giftAvailabilityId": "B3Z77HRCCZ5C",
       "offerStartsAt": "2026-11-30T08:00:00.0000000Z",
       "offerEndsAt": "2026-12-22T07:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9243,32 +8919,7 @@
       "giftAvailabilityId": "9WMZDKZ117QV",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
-      "source": "Microsoft Display Catalog"
-    },
-    {
-      "id": "9P3FJ21JH844:0010",
-      "productId": "9P3FJ21JH844",
-      "skuId": "0010",
-      "title": "The Last Cat in the Universe",
-      "url": "https://www.xbox.com/es-MX/games/store/-/9P3FJ21JH844/0010",
-      "image": "https://store-images.s-microsoft.com/image/apps.55227.14543581687743587.4367468a-84e6-41c1-8f37-9f51a751802d.eb7ce8f8-0e18-47ac-8ff4-04d41474a9c8?w=640&h=360&q=85",
-      "originalSalePrice": 98.4,
-      "originalFullPrice": 123,
-      "discount": "-20%",
-      "platform": "Xbox One · Xbox Series X|S",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S"
-      ],
-      "kind": "game",
-      "market": "MX",
-      "currency": "MXN",
-      "giftable": true,
-      "giftAvailabilityId": "B11DWRN7ZH60",
-      "offerStartsAt": "2026-11-27T00:00:00.0000000Z",
-      "offerEndsAt": "2026-12-05T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9293,7 +8944,7 @@
       "giftAvailabilityId": "9V9RZDRNSXRC",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9318,7 +8969,7 @@
       "giftAvailabilityId": "B2BVHBSXHML1",
       "offerStartsAt": "2026-11-27T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-06T14:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9342,7 +8993,7 @@
       "giftAvailabilityId": "B3TKQGGR7HSC",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9367,7 +9018,7 @@
       "giftAvailabilityId": "B4R56RQTP2J0",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9391,7 +9042,7 @@
       "giftAvailabilityId": "B1Q95M8S234S",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9416,7 +9067,7 @@
       "giftAvailabilityId": "9PKTRD25BQ9R",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9441,7 +9092,7 @@
       "giftAvailabilityId": "9SPKHH58B1GW",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9466,7 +9117,7 @@
       "giftAvailabilityId": "B3073359BV74",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T19:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9491,7 +9142,7 @@
       "giftAvailabilityId": "9QS58L96DNNG",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9516,7 +9167,7 @@
       "giftAvailabilityId": "B0RXVVTPJKH7",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9540,7 +9191,7 @@
       "giftAvailabilityId": "9N9RSNR19G5H",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9565,7 +9216,7 @@
       "giftAvailabilityId": "9MZQ7VQ4BKB8",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9590,7 +9241,7 @@
       "giftAvailabilityId": "B2GFFPWVGK3C",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9615,7 +9266,7 @@
       "giftAvailabilityId": "B3XCBT4J4803",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-18T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9640,7 +9291,7 @@
       "giftAvailabilityId": "B4FFBS3HLH66",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-18T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9664,7 +9315,7 @@
       "giftAvailabilityId": "B1DMQ7QDWPS9",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-16T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9689,7 +9340,7 @@
       "giftAvailabilityId": "B4C9FHD9KLV3",
       "offerStartsAt": "2018-02-20T10:00:00.0000000Z",
       "offerEndsAt": "9998-12-30T00:00:00.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9714,7 +9365,7 @@
       "giftAvailabilityId": "9WHNVL1KZQV7",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9738,7 +9389,7 @@
       "giftAvailabilityId": "9P8GPNDWG087",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9762,7 +9413,7 @@
       "giftAvailabilityId": "9VQCB3PH1K97",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9787,7 +9438,7 @@
       "giftAvailabilityId": "9VWBCM65TG7K",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9812,7 +9463,7 @@
       "giftAvailabilityId": "B4KMH9BX3PS9",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9837,7 +9488,7 @@
       "giftAvailabilityId": "9Z5Z61FJ4DDG",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9862,7 +9513,7 @@
       "giftAvailabilityId": "9MV7P6DB671V",
       "offerStartsAt": "2026-11-26T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-10T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9886,7 +9537,7 @@
       "giftAvailabilityId": "B38R2ZQG2W6T",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9911,7 +9562,7 @@
       "giftAvailabilityId": "B506KSJ3LHZ5",
       "offerStartsAt": "2026-11-25T22:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9936,7 +9587,7 @@
       "giftAvailabilityId": "9S5Z91RRW71G",
       "offerStartsAt": "2026-12-03T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9960,7 +9611,7 @@
       "giftAvailabilityId": "9SMR6JRR4TZ1",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -9985,7 +9636,7 @@
       "giftAvailabilityId": "9ST3CC5F9C96",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -10010,7 +9661,7 @@
       "giftAvailabilityId": "B4BKMF94F8CX",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -10035,7 +9686,7 @@
       "giftAvailabilityId": "B0LVSGVRZF60",
       "offerStartsAt": "2026-12-04T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-19T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -10060,7 +9711,7 @@
       "giftAvailabilityId": "9PG5464HZ575",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -10085,7 +9736,7 @@
       "giftAvailabilityId": "B0PMPD7T05R1",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -10110,7 +9761,7 @@
       "giftAvailabilityId": "9PMS4WXVF1VB",
       "offerStartsAt": "2026-12-04T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-18T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -10135,7 +9786,7 @@
       "giftAvailabilityId": "9XG11KTHPJBH",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-08T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -10160,7 +9811,7 @@
       "giftAvailabilityId": "9SVLQ5WK3GXS",
       "offerStartsAt": "2026-12-01T00:00:00.0000000Z",
       "offerEndsAt": "2026-12-15T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -10184,7 +9835,7 @@
       "giftAvailabilityId": "9ZN8DCNHD24L",
       "offerStartsAt": "2026-12-03T16:00:00.0000000Z",
       "offerEndsAt": "2026-12-17T09:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     },
     {
@@ -10209,7 +9860,7 @@
       "giftAvailabilityId": "9R20H7VH6XLR",
       "offerStartsAt": "2026-12-03T10:00:00.0000000Z",
       "offerEndsAt": "2026-12-07T23:59:59.0000000Z",
-      "verifiedAt": "2026-12-05T07:43:52.114Z",
+      "verifiedAt": "2026-12-05T20:28:18.663Z",
       "source": "Microsoft Display Catalog"
     }
   ]
